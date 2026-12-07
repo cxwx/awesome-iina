@@ -37,7 +37,7 @@
 ## 官方资源
 
 - [iina.io](https://iina.io) — 官方网站。
-- [iina/iina](https://github.com/iina/iina) — IINA 源代码。 `⭐ 47381 · 🗓 2026-11`
+- [iina/iina](https://github.com/iina/iina) — IINA 源代码。 `⭐ 47460 · 🗓 2026-12`
 - [Plugin Center](https://iina.io/plugins/) — 官方插件目录，可在 IINA 的插件管理器中直接安装。
 - [docs.iina.io](https://docs.iina.io/) — 官方插件 API 文档。
 - [GitHub Discussions](https://github.com/iina/iina/discussions) — 问答、功能讨论与版本反馈。
@@ -70,17 +70,17 @@ brew install --cask iina
 - [ada-bee/jellyfin-iina](https://github.com/ada-bee/jellyfin-iina) — 浏览并观看 Jellyfin 服务器上的内容。 `⭐ 31 · 🗓 2026-10`
 - [ada-bee/youtube-iina](https://github.com/ada-bee/youtube-iina) — 在侧边栏浏览并观看 YouTube 视频。 `⭐ 11 · 🗓 2026-02`
 - [Arnav12S/iina-contentplay](https://github.com/Arnav12S/iina-contentplay) — 搜索电影/剧集，通过 Stremio 解析 Real-Debrid 链接，整季作为播放列表播放。 `⭐ 6 · 🗓 2026-11`
-- [DTTerastar/iina-plugin-channels](https://github.com/DTTerastar/iina-plugin-channels) — IPTV 频道浏览器：M3U 播放列表，支持搜索、分组和 XMLTV 节目单。 `⭐ 6 · 🗓 2026-11`
-- [mhajder/iina-jellyfin](https://github.com/mhajder/iina-jellyfin) — Jellyfin 媒体浏览器侧边栏，支持自动下载字幕。 `⭐ 96 · 🗓 2026-11`
-- [ozykhan/iina-airplay](https://github.com/ozykhan/iina-airplay) — 通过 AirPlay 将当前视频投到 Apple TV，IINA 变身遥控器。 `⭐ 46 · 🗓 2026-11`
+- [DTTerastar/iina-plugin-channels](https://github.com/DTTerastar/iina-plugin-channels) — IPTV 频道浏览器：M3U 播放列表，支持搜索、分组和 XMLTV 节目单。 `⭐ 7 · 🗓 2026-11`
+- [mhajder/iina-jellyfin](https://github.com/mhajder/iina-jellyfin) — Jellyfin 媒体浏览器侧边栏，支持自动下载字幕。 `⭐ 99 · 🗓 2026-12`
+- [ozykhan/iina-airplay](https://github.com/ozykhan/iina-airplay) — 通过 AirPlay 将当前视频投到 Apple TV，IINA 变身遥控器。 `⭐ 47 · 🗓 2026-11`
 - [qydxyx/iina-webdav](https://github.com/qydxyx/iina-webdav) — 连接 WebDAV 服务器，浏览媒体并将文件或文件夹加入播放列表。 `⭐ 0 · 🗓 2026-11`
 
 ### 字幕
 
 - [bbeny123/iina-save-subs-with-delay](https://github.com/bbeny123/iina-save-subs-with-delay) — 保存字幕时把当前延迟一并写入。 `⭐ 3 · 🗓 2026-02`
 - [Robpol86/iina-file-name-search](https://github.com/Robpol86/iina-file-name-search) — 在可配置的网站上搜索当前播放的文件名。 `⭐ 2 · 🗓 2025-09` 💤
-- [isparkyou-github/iina-realtime-speech-translator](https://github.com/isparkyou-github/iina-realtime-speech-translator) — 实时语音转写与翻译。 `⭐ 5 · 🗓 2026-06`
-- [janwee-sha/SubTandem](https://github.com/janwee-sha/SubTandem) — 实时 AI 双语字幕翻译。 `⭐ 5 · 🗓 2026-11`
+- [isparkyou-github/iina-realtime-speech-translator](https://github.com/isparkyou-github/iina-realtime-speech-translator) — 实时语音转写与翻译。 `⭐ 6 · 🗓 2026-06`
+- [janwee-sha/SubTandem](https://github.com/janwee-sha/SubTandem) — 实时 AI 双语字幕翻译。 `⭐ 5 · 🗓 2026-12`
 - [wilbeibi/iina-plugin-assrt](https://github.com/wilbeibi/iina-plugin-assrt) — 从 assrt.net（伪射手）搜索并自动下载中文字幕，支持 alass 时间轴校正。 `⭐ 0 · 🗓 2026-07`
 - [yuxiqian/whisperina](https://github.com/yuxiqian/whisperina) — 使用 OpenAI Whisper 模型在本地生成字幕。 `⭐ 14 · 🗓 2025-06` 💤
 
@@ -92,12 +92,12 @@ brew install --cask iina
 - [D0CA/iina-cinemode](https://github.com/D0CA/iina-cinemode) — 全屏暂停遮罩、跳过片头，以及可选的 Stremio 下一集快捷键。 `⭐ 5 · 🗓 2026-10`
 - [glechic/iina-bilingual-audio](https://github.com/glechic/iina-bilingual-audio) — 左右声道分离播放两条音轨，双语观看。 `⭐ 2 · 🗓 2026-07`
 - [leo-mathurin/iina-nightshift-fs](https://github.com/leo-mathurin/iina-nightshift-fs) — 全屏播放时自动关闭 macOS 的 Night Shift。 `⭐ 2 · 🗓 2026-05`
-- [nastarandarjani/iina-pip-toggle](https://github.com/nastarandarjani/iina-pip-toggle) — 在画中画与全屏之间切换。 `⭐ 9 · 🗓 2026-04`
+- [nastarandarjani/iina-pip-toggle](https://github.com/nastarandarjani/iina-pip-toggle) — 在画中画与全屏之间切换。 `⭐ 10 · 🗓 2026-04`
 - [pangziqiang/iina-auto-skip](https://github.com/pangziqiang/iina-auto-skip) — 通过拖拽标记自动跳过片头片尾。 `⭐ 4 · 🗓 2026-10`
 - [pparanoiidd/iina-skip-intro](https://github.com/pparanoiidd/iina-skip-intro) — 检测并跳过片头、回顾和 Staff 片尾。 `⭐ 23 · 🗓 2026-10`
-- [Tommy12356F/iina-hold-to-speed](https://github.com/Tommy12356F/iina-hold-to-speed) — 按住空格以 2 倍速播放，就像 YouTube 一样。 `⭐ 17 · 🗓 2026-11`
+- [Tommy12356F/iina-hold-to-speed](https://github.com/Tommy12356F/iina-hold-to-speed) — 按住空格以 2 倍速播放，就像 YouTube 一样。 `⭐ 18 · 🗓 2026-11`
 - [treehog2/iina-absave-plugin](https://github.com/treehog2/iina-absave-plugin) — 保存 AB 循环。 `⭐ 5 · 🗓 2025-11` 💤
-- [Zain-Imam/iina-episode-info](https://github.com/Zain-Imam/iina-episode-info) — 暂停时显示 TMDB 剧集/电影信息，内置字幕搜索。 `⭐ 14 · 🗓 2026-10`
+- [Zain-Imam/iina-episode-info](https://github.com/Zain-Imam/iina-episode-info) — 暂停时显示 TMDB 剧集/电影信息，内置字幕搜索。 `⭐ 14 · 🗓 2026-12`
 
 ### 视频与音频处理
 
@@ -105,9 +105,9 @@ brew install --cask iina
 - [bbeny123/iina-hdr-screenshot](https://github.com/bbeny123/iina-hdr-screenshot) — 使用 ffmpeg 截取 HDR 截图。 `⭐ 5 · 🗓 2026-02`
 - [Fhlisherman/iina-video-upscaler](https://github.com/Fhlisherman/iina-video-upscaler) — GPU 加速超分辨率放大。 `⭐ 25 · 🗓 2026-04`
 - [Gabe-LS/iina-audio-normalize](https://github.com/Gabe-LS/iina-audio-normalize) — 自动音量标准化（峰值与 EBU R128 响度两种模式）。 `⭐ 6 · 🗓 2026-05`
-- [karthisnk/multi-cutter-iina](https://github.com/karthisnk/multi-cutter-iina) — 用 ffmpeg 剪出多段片段，支持批量剪辑、竖屏裁剪、格式选择与预览。 `⭐ 15 · 🗓 2026-01`
+- [karthisnk/multi-cutter-iina](https://github.com/karthisnk/multi-cutter-iina) — 用 ffmpeg 剪出多段片段，支持批量剪辑、竖屏裁剪、格式选择与预览。 `⭐ 16 · 🗓 2026-01`
 - [lenadweb/iina-plugin-keystone](https://github.com/lenadweb/iina-plugin-keystone) — 投影仪垂直/水平梯形校正，可实时调整。 `⭐ 2 · 🗓 2026-09`
-- [yorkyang2333/iina-AnimeEnhancer](https://github.com/yorkyang2333/iina-AnimeEnhancer) — 通过侧边栏管理 Anime4K 与 AnimeJaNai 着色器，实时动画超分。 `⭐ 37 · 🗓 2026-11`
+- [yorkyang2333/iina-AnimeEnhancer](https://github.com/yorkyang2333/iina-AnimeEnhancer) — 通过侧边栏管理 Anime4K 与 AnimeJaNai 着色器，实时动画超分。 `⭐ 35 · 🗓 2026-11`
 - [fetzu/iina-plugin-vr2d](https://github.com/fetzu/iina-plugin-vr2d) — 把 VR 3D 视频（180°/360°、左右/上下、等距圆柱或鱼眼）转为可平移缩放的平面 2D 画面观看。 `⭐ 4 · 🗓 2026-08`
 
 ### 播放列表与媒体库
@@ -119,11 +119,11 @@ brew install --cask iina
 - [qktechies/iina-plugin-file-viewer](https://github.com/qktechies/iina-plugin-file-viewer) — 收藏文件夹、浏览目录结构，无需离开 IINA 即可播放文件。 `⭐ 25 · 🗓 2026-02`
 - [roboloop/media-manager](https://github.com/roboloop/media-manager) — 在播放器里直接给媒体文件打标签、做整理。 `⭐ 4 · 🗓 2026-04`
 - [thepushkarp/iina-metadata](https://github.com/thepushkarp/iina-metadata) — 通过 TMDB/TVmaze 识别电影和剧集，把元数据与封面写入 MKV/MP4（兼容 Kodi/Infuse）。 `⭐ 1 · 🗓 2026-11`
-- [wyattowalsh/iina-plugin-bookmarks](https://github.com/wyattowalsh/iina-plugin-bookmarks) — 保存并管理视频书签（时间点）。 `⭐ 20 · 🗓 2026-11`
+- [wyattowalsh/iina-plugin-bookmarks](https://github.com/wyattowalsh/iina-plugin-bookmarks) — 保存并管理视频书签（时间点）。 `⭐ 21 · 🗓 2026-11`
 
 ### 弹幕
 
-- [karappo-yu/iina-plugin-danmaku-cosmos](https://github.com/karappo-yu/iina-plugin-danmaku-cosmos) — Niconico/Bilibili/DanDanPlay 弹幕，CSS 与 Canvas 双渲染，支持 Comment Art 与样式预设。 `⭐ 20 · 🗓 2026-11`
+- [karappo-yu/iina-plugin-danmaku-cosmos](https://github.com/karappo-yu/iina-plugin-danmaku-cosmos) — Niconico/Bilibili/DanDanPlay 弹幕，CSS 与 Canvas 双渲染，支持 Comment Art 与样式预设。 `⭐ 20 · 🗓 2026-12`
 - [xjbeta/iina-plugin-danmaku](https://github.com/xjbeta/iina-plugin-danmaku) — 在画面上叠加弹幕。 `⭐ 25 · 🗓 2026-09`
 
 ### 语言学习
@@ -159,12 +159,12 @@ brew install --cask iina
 
 ## 工具与脚本
 
-- [kjtsune/embyToLocalPlayer](https://github.com/kjtsune/embyToLocalPlayer) — 让 Emby/Jellyfin/Plex 调用本地播放器（含 IINA）播放，并回传播放进度。 `⭐ 1468 · 🗓 2026-11`
-- [LuckyPuppy514/external-player](https://github.com/LuckyPuppy514/external-player) — 浏览器油猴脚本，把网页视频投递到外部播放器。 `⭐ 382 · 🗓 2025-11` 💤
+- [kjtsune/embyToLocalPlayer](https://github.com/kjtsune/embyToLocalPlayer) — 让 Emby/Jellyfin/Plex 调用本地播放器（含 IINA）播放，并回传播放进度。 `⭐ 1471 · 🗓 2026-11`
+- [LuckyPuppy514/external-player](https://github.com/LuckyPuppy514/external-player) — 浏览器油猴脚本，把网页视频投递到外部播放器。 `⭐ 383 · 🗓 2025-11` 💤
 - [n3d1117/acestream-iina](https://github.com/n3d1117/acestream-iina) — 在 macOS 上用 IINA 播放 Ace Stream。 `⭐ 31 · 🗓 2019-11` 💤
 - [fullmetalsheep/mpv-iina-scripts](https://github.com/fullmetalsheep/mpv-iina-scripts) — 为 IINA 制作/魔改的 mpv Lua 脚本合集。 `⭐ 19 · 🗓 2018-10` 💤
-- [wpdevelopment11/remote_mpv](https://github.com/wpdevelopment11/remote_mpv) — 通过 HTTP 远程控制 mpv/IINA 播放，手机或其他电脑均可。 `⭐ 5 · 🗓 2026-06`
-- [CogentRedTester/mpv-sub-select](https://github.com/CogentRedTester/mpv-sub-select) — mpv Lua 脚本，按音轨语言、轨道标题和自定义条件自动选择字幕轨道；放入 IINA 的 mpv 配置目录即可生效。 `⭐ 136 · 🗓 2025-04` 💤
+- [wpdevelopment11/remote_mpv](https://github.com/wpdevelopment11/remote_mpv) — 通过 HTTP 远程控制 mpv/IINA 播放，手机或其他电脑均可。 `⭐ 6 · 🗓 2026-06`
+- [CogentRedTester/mpv-sub-select](https://github.com/CogentRedTester/mpv-sub-select) — mpv Lua 脚本，按音轨语言、轨道标题和自定义条件自动选择字幕轨道；放入 IINA 的 mpv 配置目录即可生效。 `⭐ 137 · 🗓 2025-04` 💤
 
 ## Fork 版本
 
@@ -174,8 +174,8 @@ brew install --cask iina
 
 - [Plugin API 文档](https://docs.iina.io/) — IINA 插件 API 官方文档。
 - [iina/iina-plugin-template](https://github.com/iina/iina-plugin-template) — 使用 iina-cli 创建插件的官方模板。 `⭐ 8 · 🗓 2025-07` 💤
-- [iina/iina-plugin-definition](https://github.com/iina/iina-plugin-definition) — 插件 API 的 TypeScript 类型定义（npm 包：`iina-plugin-definition`）。 `⭐ 27 · 🗓 2026-11`
-- [iina/deps-buildscripts](https://github.com/iina/deps-buildscripts) — 1.5.0 起 IINA 依赖（mpv、ffmpeg 等）的构建脚本。 `⭐ 1 · 🗓 2026-11`
+- [iina/iina-plugin-definition](https://github.com/iina/iina-plugin-definition) — 插件 API 的 TypeScript 类型定义（npm 包：`iina-plugin-definition`）。 `⭐ 28 · 🗓 2026-11`
+- [iina/deps-buildscripts](https://github.com/iina/deps-buildscripts) — 1.5.0 起 IINA 依赖（mpv、ffmpeg 等）的构建脚本。 `⭐ 1 · 🗓 2026-12`
 - [iina/homebrew-mpv-iina](https://github.com/iina/homebrew-mpv-iina) — IINA 定制 mpv/ffmpeg 的 Homebrew tap（已停止维护）。 `⭐ 20 · 🗓 2026-09` 🗄
 - [plugins.json](https://github.com/iina/iina/blob/develop/plugins.json) — Plugin Center 的索引文件；向 `develop` 分支提 PR 即可收录你的插件。
 
@@ -183,7 +183,7 @@ brew install --cask iina
 
 - [IINA（维基百科）](https://en.wikipedia.org/wiki/IINA) — 背景与历史。
 - [mpv 手册](https://mpv.io/manual/master/) — IINA 的高级设置暴露了大部分 mpv 选项，mpv 手册是权威参考。
-- [yt-dlp](https://github.com/yt-dlp/yt-dlp) — IINA 在线播放及许多插件的底层依赖。 `⭐ 211795 · 🗓 2026-11`
+- [yt-dlp](https://github.com/yt-dlp/yt-dlp) — IINA 在线播放及许多插件的底层依赖。 `⭐ 213575 · 🗓 2026-12`
 
 ## 参与贡献
 
