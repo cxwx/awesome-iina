@@ -37,7 +37,7 @@
 ## 官方资源
 
 - [iina.io](https://iina.io) — 官方网站。
-- [iina/iina](https://github.com/iina/iina) — IINA 源代码。 `⭐ 47535 · 🗓 2026-12`
+- [iina/iina](https://github.com/iina/iina) — IINA 源代码。 `⭐ 47622 · 🗓 2026-12`
 - [Plugin Center](https://iina.io/plugins/) — 官方插件目录，可在 IINA 的插件管理器中直接安装。
 - [docs.iina.io](https://docs.iina.io/) — 官方插件 API 文档。
 - [GitHub Discussions](https://github.com/iina/iina/discussions) — 问答、功能讨论与版本反馈。
@@ -62,7 +62,7 @@ brew install --cask iina
 
 - [iina/plugin-opensub](https://github.com/iina/plugin-opensub) — 在 opensubtitles.com 搜索并下载字幕。 `⭐ 22 · 🗓 2026-04`
 - [iina/plugin-more-seeking](https://github.com/iina/plugin-more-seeking) — 增加更多快进快退选项。 `⭐ 14 · 🗓 2025-05` 💤
-- [iina/plugin-online-media](https://github.com/iina/plugin-online-media) — 通过 yt-dlp 播放在线视频，支持实时切换分辨率。 `⭐ 50 · 🗓 2026-08`
+- [iina/plugin-online-media](https://github.com/iina/plugin-online-media) — 通过 yt-dlp 播放在线视频，支持实时切换分辨率。 `⭐ 51 · 🗓 2026-08`
 - [iina/plugin-userscript](https://github.com/iina/plugin-userscript) — 在 IINA 中加载 userscript。 `⭐ 62 · 🗓 2026-04`
 
 ### 媒体服务器与在线播放
@@ -71,9 +71,9 @@ brew install --cask iina
 - [ada-bee/youtube-iina](https://github.com/ada-bee/youtube-iina) — 在侧边栏浏览并观看 YouTube 视频。 `⭐ 13 · 🗓 2026-02`
 - [Arnav12S/iina-contentplay](https://github.com/Arnav12S/iina-contentplay) — 搜索电影/剧集，通过 Stremio 解析 Real-Debrid 链接，整季作为播放列表播放。 `⭐ 8 · 🗓 2026-11`
 - [DTTerastar/iina-plugin-channels](https://github.com/DTTerastar/iina-plugin-channels) — IPTV 频道浏览器：M3U 播放列表，支持搜索、分组和 XMLTV 节目单。 `⭐ 8 · 🗓 2026-12`
-- [mhajder/iina-jellyfin](https://github.com/mhajder/iina-jellyfin) — Jellyfin 媒体浏览器侧边栏，支持自动下载字幕。 `⭐ 101 · 🗓 2026-12`
-- [ozykhan/iina-airplay](https://github.com/ozykhan/iina-airplay) — 通过 AirPlay 将当前视频投到 Apple TV，IINA 变身遥控器。 `⭐ 48 · 🗓 2026-12`
-- [qydxyx/iina-webdav](https://github.com/qydxyx/iina-webdav) — 连接 WebDAV 服务器，浏览媒体并将文件或文件夹加入播放列表。 `⭐ 1 · 🗓 2026-11`
+- [mhajder/iina-jellyfin](https://github.com/mhajder/iina-jellyfin) — Jellyfin 媒体浏览器侧边栏，支持自动下载字幕。 `⭐ 102 · 🗓 2026-12`
+- [ozykhan/iina-airplay](https://github.com/ozykhan/iina-airplay) — 通过 AirPlay 将当前视频投到 Apple TV，IINA 变身遥控器。 `⭐ 50 · 🗓 2026-12`
+- [qydxyx/iina-webdav](https://github.com/qydxyx/iina-webdav) — 连接 WebDAV 服务器，浏览媒体并将文件或文件夹加入播放列表。 `⭐ 1 · 🗓 2026-12`
 
 ### 字幕
 
@@ -108,7 +108,7 @@ brew install --cask iina
 - [karthisnk/multi-cutter-iina](https://github.com/karthisnk/multi-cutter-iina) — 用 ffmpeg 剪出多段片段，支持批量剪辑、竖屏裁剪、格式选择与预览。 `⭐ 17 · 🗓 2026-01`
 - [lenadweb/iina-plugin-keystone](https://github.com/lenadweb/iina-plugin-keystone) — 投影仪垂直/水平梯形校正，可实时调整。 `⭐ 3 · 🗓 2026-09`
 - [yorkyang2333/iina-AnimeEnhancer](https://github.com/yorkyang2333/iina-AnimeEnhancer) — 通过侧边栏管理 Anime4K 与 AnimeJaNai 着色器，实时动画超分。 `⭐ 36 · 🗓 2026-12`
-- [fetzu/iina-plugin-vr2d](https://github.com/fetzu/iina-plugin-vr2d) — 把 VR 3D 视频（180°/360°、左右/上下、等距圆柱或鱼眼）转为可平移缩放的平面 2D 画面观看。 `⭐ 6 · 🗓 2026-08`
+- [fetzu/iina-plugin-vr2d](https://github.com/fetzu/iina-plugin-vr2d) — 把 VR 3D 视频（180°/360°、左右/上下、等距圆柱或鱼眼）转为可平移缩放的平面 2D 画面观看。 `⭐ 7 · 🗓 2026-08`
 
 ### 播放列表与媒体库
 
@@ -128,7 +128,7 @@ brew install --cask iina
 
 ### 语言学习
 
-- [afn478/iinatan](https://github.com/afn478/iinatan) — 在 IINA 里查词典、挖 Anki 生词卡。 `⭐ 9 · 🗓 2026-11`
+- [afn478/iinatan](https://github.com/afn478/iinatan) — 在 IINA 里查词典、挖 Anki 生词卡。 `⭐ 11 · 🗓 2026-11`
 - [AkihaZhang/hoshitan](https://github.com/AkihaZhang/hoshitan) — 实验性字幕查词与 Anki 制卡。 `⭐ 4 · 🗓 2026-06`
 - [alyssabedard/mpv2anki](https://github.com/alyssabedard/mpv2anki) — 用于 Anki 制卡的 mpv 脚本：自动截取字幕、音频片段和截图。 `⭐ 20 · 🗓 2025-10` 💤
 - [kerim/iina-clickable-subtitles](https://github.com/kerim/iina-clickable-subtitles) — 点击字幕中的单词，用 macOS"查询"取词。 `⭐ 19 · 🗓 2025-11` 💤
@@ -138,7 +138,7 @@ brew install --cask iina
 ### 观看记录同步
 
 - [ethanndickson/iina-lastfm](https://github.com/ethanndickson/iina-lastfm) — 把 IINA 播放的音乐 scrobble 到 Last.fm 的 mpv 脚本。 `⭐ 48 · 🗓 2025-02` 💤
-- [gridness/anilist-sync](https://github.com/gridness/anilist-sync) — 本地动画看到 85% 后自动同步到 AniList。 `⭐ 1 · 🗓 2026-10`
+- [gridness/anilist-sync](https://github.com/gridness/anilist-sync) — 本地动画看到 85% 后自动同步到 AniList。 `⭐ 1 · 🗓 2026-12`
 - [i3p9/iina-trakt-scrobbler](https://github.com/i3p9/iina-trakt-scrobbler) — Trakt.tv scrobbler。 `⭐ 6 · 🗓 2026-05`
 - [kevllarco/iina-plex-sync](https://github.com/kevllarco/iina-plex-sync) — 把本地播放进度和已看状态同步到 Plex。 `⭐ 3 · 🗓 2026-10`
 - [notfire/iina-listenbrainz](https://git.notfire.cc/notfire/iina-listenbrainz) — 把音乐 scrobble 到 ListenBrainz。
@@ -159,7 +159,7 @@ brew install --cask iina
 
 ## 工具与脚本
 
-- [kjtsune/embyToLocalPlayer](https://github.com/kjtsune/embyToLocalPlayer) — 让 Emby/Jellyfin/Plex 调用本地播放器（含 IINA）播放，并回传播放进度。 `⭐ 1475 · 🗓 2026-12`
+- [kjtsune/embyToLocalPlayer](https://github.com/kjtsune/embyToLocalPlayer) — 让 Emby/Jellyfin/Plex 调用本地播放器（含 IINA）播放，并回传播放进度。 `⭐ 1479 · 🗓 2026-12`
 - [LuckyPuppy514/external-player](https://github.com/LuckyPuppy514/external-player) — 浏览器油猴脚本，把网页视频投递到外部播放器。 `⭐ 383 · 🗓 2025-11` 💤
 - [n3d1117/acestream-iina](https://github.com/n3d1117/acestream-iina) — 在 macOS 上用 IINA 播放 Ace Stream。 `⭐ 31 · 🗓 2019-11` 💤
 - [fullmetalsheep/mpv-iina-scripts](https://github.com/fullmetalsheep/mpv-iina-scripts) — 为 IINA 制作/魔改的 mpv Lua 脚本合集。 `⭐ 19 · 🗓 2018-10` 💤
@@ -183,7 +183,7 @@ brew install --cask iina
 
 - [IINA（维基百科）](https://en.wikipedia.org/wiki/IINA) — 背景与历史。
 - [mpv 手册](https://mpv.io/manual/master/) — IINA 的高级设置暴露了大部分 mpv 选项，mpv 手册是权威参考。
-- [yt-dlp](https://github.com/yt-dlp/yt-dlp) — IINA 在线播放及许多插件的底层依赖。 `⭐ 215515 · 🗓 2026-12`
+- [yt-dlp](https://github.com/yt-dlp/yt-dlp) — IINA 在线播放及许多插件的底层依赖。 `⭐ 217183 · 🗓 2026-12`
 
 ## 参与贡献
 
