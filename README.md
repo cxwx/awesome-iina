@@ -35,7 +35,7 @@ English | [简体中文](README.zh-CN.md) (community translation — may lag beh
 ## Official Resources
 
 - [iina.io](https://iina.io) — Official website.
-- [iina/iina](https://github.com/iina/iina) — Source code of IINA. `⭐ 47622 · 🗓 2026-12`
+- [iina/iina](https://github.com/iina/iina) — Source code of IINA. `⭐ 47742 · 🗓 2026-12`
 - [Plugin Center](https://iina.io/plugins/) — Official curated plugin directory, installed directly from IINA's plugin manager.
 - [docs.iina.io](https://docs.iina.io/) — Official plugin API documentation.
 - [GitHub Discussions](https://github.com/iina/iina/discussions) — Q&A, feature ideas and release feedback.
@@ -65,12 +65,12 @@ Plugins are written in JavaScript, packaged as `.iinaplgz`, and installed from I
 
 ### Media Servers & Streaming
 
-- [ada-bee/jellyfin-iina](https://github.com/ada-bee/jellyfin-iina) — Browse and watch content from your Jellyfin server. `⭐ 32 · 🗓 2026-10`
-- [ada-bee/youtube-iina](https://github.com/ada-bee/youtube-iina) — Browse and watch YouTube videos in a sidebar. `⭐ 13 · 🗓 2026-02`
+- [ada-bee/jellyfin-iina](https://github.com/ada-bee/jellyfin-iina) — Browse and watch content from your Jellyfin server. `⭐ 33 · 🗓 2026-10`
+- [ada-bee/youtube-iina](https://github.com/ada-bee/youtube-iina) — Browse and watch YouTube videos in a sidebar.
 - [Arnav12S/iina-contentplay](https://github.com/Arnav12S/iina-contentplay) — Search movies/series, resolve Real-Debrid streams via Stremio, then play a whole season as a playlist. `⭐ 8 · 🗓 2026-11`
 - [DTTerastar/iina-plugin-channels](https://github.com/DTTerastar/iina-plugin-channels) — IPTV channel browser: M3U playlists with search, groups and an XMLTV now/next guide. `⭐ 8 · 🗓 2026-12`
 - [mhajder/iina-jellyfin](https://github.com/mhajder/iina-jellyfin) — Jellyfin media browser sidebar with automatic subtitle downloading. `⭐ 102 · 🗓 2026-12`
-- [ozykhan/iina-airplay](https://github.com/ozykhan/iina-airplay) — Cast the current file to an Apple TV over AirPlay; IINA stays the remote. `⭐ 50 · 🗓 2026-12`
+- [ozykhan/iina-airplay](https://github.com/ozykhan/iina-airplay) — Cast the current file to an Apple TV over AirPlay; IINA stays the remote. `⭐ 51 · 🗓 2026-12`
 - [qydxyx/iina-webdav](https://github.com/qydxyx/iina-webdav) — Connect to a WebDAV server, browse media, and add files or folders to the playlist. `⭐ 1 · 🗓 2026-12`
 
 ### Subtitles & Captions
@@ -86,12 +86,12 @@ Plugins are written in JavaScript, packaged as `.iinaplgz`, and installed from I
 
 - [alexkuang0/iina-key-binding-youtube](https://github.com/alexkuang0/iina-key-binding-youtube) — Key bindings modeled on YouTube's keyboard shortcuts. `⭐ 12 · 🗓 2023-08` 💤
 - [aminozuur/iina-thumbnails](https://github.com/aminozuur/iina-thumbnails) — Clickable thumbnails for each video. `⭐ 7 · 🗓 2026-11`
-- [bbeny123/iina-jump-to-frame](https://github.com/bbeny123/iina-jump-to-frame) — Frame-accurate navigation by frame number. `⭐ 17 · 🗓 2026-02`
+- [bbeny123/iina-jump-to-frame](https://github.com/bbeny123/iina-jump-to-frame) — Frame-accurate navigation by frame number. `⭐ 17 · 🗓 2026-12`
 - [D0CA/iina-cinemode](https://github.com/D0CA/iina-cinemode) — Fullscreen pause overlay, skip intro, and an optional Stremio next-episode shortcut. `⭐ 6 · 🗓 2026-10`
 - [glechic/iina-bilingual-audio](https://github.com/glechic/iina-bilingual-audio) — Play two audio tracks with left/right channel separation for bilingual viewing. `⭐ 2 · 🗓 2026-07`
 - [leo-mathurin/iina-nightshift-fs](https://github.com/leo-mathurin/iina-nightshift-fs) — Disable macOS Night Shift while in fullscreen. `⭐ 2 · 🗓 2026-05`
 - [nastarandarjani/iina-pip-toggle](https://github.com/nastarandarjani/iina-pip-toggle) — Toggle Picture-in-Picture to fullscreen. `⭐ 11 · 🗓 2026-04`
-- [pangziqiang/iina-auto-skip](https://github.com/pangziqiang/iina-auto-skip) — Automatically skip intro and outro sections with a drag-to-set overlay. `⭐ 5 · 🗓 2026-10`
+- [pangziqiang/iina-auto-skip](https://github.com/pangziqiang/iina-auto-skip) — Automatically skip intro and outro sections with a drag-to-set overlay. `⭐ 6 · 🗓 2026-10`
 - [pparanoiidd/iina-skip-intro](https://github.com/pparanoiidd/iina-skip-intro) — Detect and skip intros, recaps and credits. `⭐ 24 · 🗓 2026-10`
 - [Tommy12356F/iina-hold-to-speed](https://github.com/Tommy12356F/iina-hold-to-speed) — Hold Space to play at 2× speed, just like YouTube. `⭐ 19 · 🗓 2026-11`
 - [treehog2/iina-absave-plugin](https://github.com/treehog2/iina-absave-plugin) — Save AB loops. `⭐ 5 · 🗓 2025-11` 💤
@@ -105,7 +105,7 @@ Plugins are written in JavaScript, packaged as `.iinaplgz`, and installed from I
 - [Gabe-LS/iina-audio-normalize](https://github.com/Gabe-LS/iina-audio-normalize) — Automatic audio normalization (peak and EBU R128 loudness modes). `⭐ 6 · 🗓 2026-05`
 - [karthisnk/multi-cutter-iina](https://github.com/karthisnk/multi-cutter-iina) — Cut multiple clips with ffmpeg, with batch clipping, vertical clips, format selection and preview. `⭐ 17 · 🗓 2026-01`
 - [lenadweb/iina-plugin-keystone](https://github.com/lenadweb/iina-plugin-keystone) — Vertical/horizontal keystone correction for projectors, adjusted live. `⭐ 3 · 🗓 2026-09`
-- [yorkyang2333/iina-AnimeEnhancer](https://github.com/yorkyang2333/iina-AnimeEnhancer) — Real-time anime upscaling via Anime4K and AnimeJaNai shaders, controlled from a sidebar tab. `⭐ 36 · 🗓 2026-12`
+- [yorkyang2333/iina-AnimeEnhancer](https://github.com/yorkyang2333/iina-AnimeEnhancer) — Real-time anime upscaling via Anime4K and AnimeJaNai shaders, controlled from a sidebar tab. `⭐ 37 · 🗓 2026-12`
 - [fetzu/iina-plugin-vr2d](https://github.com/fetzu/iina-plugin-vr2d) — Watch 3D VR videos (180°/360°, SBS/OU, equirectangular or fisheye) as a flat 2D image you can pan and zoom. `⭐ 7 · 🗓 2026-08`
 
 ### Playlists & Library
@@ -115,7 +115,7 @@ Plugins are written in JavaScript, packaged as `.iinaplgz`, and installed from I
 - [dotWee/iina-playlist-sortings](https://github.com/dotWee/iina-playlist-sortings) — Extra playlist sorting options. `⭐ 9 · 🗓 2026-08`
 - [HowDidTheCatGetSoFat/iina-detached-playlist](https://github.com/HowDidTheCatGetSoFat/iina-detached-playlist) — Show the playlist in its own floating window. `⭐ 10 · 🗓 2026-07`
 - [icsarisakal/iina-playlist-searchbox](https://github.com/icsarisakal/iina-playlist-searchbox) — Search the current playlist by song title and artist. `⭐ 2 · 🗓 2026-08`
-- [qktechies/iina-plugin-file-viewer](https://github.com/qktechies/iina-plugin-file-viewer) — Bookmark folders, browse directory structures, and play files without leaving IINA. `⭐ 27 · 🗓 2026-02`
+- [qktechies/iina-plugin-file-viewer](https://github.com/qktechies/iina-plugin-file-viewer) — Bookmark folders, browse directory structures, and play files without leaving IINA. `⭐ 28 · 🗓 2026-02`
 - [roboloop/media-manager](https://github.com/roboloop/media-manager) — Tag and organize media files directly from the player. `⭐ 4 · 🗓 2026-04`
 - [thepushkarp/iina-metadata](https://github.com/thepushkarp/iina-metadata) — Identify movies and episodes via TMDB/TVmaze, then save metadata and artwork into MKV/MP4 (Kodi/Infuse compatible). `⭐ 2 · 🗓 2026-11`
 - [wyattowalsh/iina-plugin-bookmarks](https://github.com/wyattowalsh/iina-plugin-bookmarks) — Save and manage video timestamps. `⭐ 21 · 🗓 2026-11`
@@ -158,7 +158,7 @@ The source of the official extension lives in the main repository under [`browse
 
 ## Tools & Scripts
 
-- [kjtsune/embyToLocalPlayer](https://github.com/kjtsune/embyToLocalPlayer) — Play Emby/Jellyfin/Plex content in local players (including IINA) with progress sync-back. `⭐ 1479 · 🗓 2026-12`
+- [kjtsune/embyToLocalPlayer](https://github.com/kjtsune/embyToLocalPlayer) — Play Emby/Jellyfin/Plex content in local players (including IINA) with progress sync-back. `⭐ 1480 · 🗓 2026-12`
 - [LuckyPuppy514/external-player](https://github.com/LuckyPuppy514/external-player) — Browser userscript to send web video to external players. `⭐ 383 · 🗓 2025-11` 💤
 - [n3d1117/acestream-iina](https://github.com/n3d1117/acestream-iina) — Play Ace Streams on macOS with IINA. `⭐ 31 · 🗓 2019-11` 💤
 - [fullmetalsheep/mpv-iina-scripts](https://github.com/fullmetalsheep/mpv-iina-scripts) — mpv Lua scripts made/forked to work with IINA. `⭐ 19 · 🗓 2018-10` 💤
@@ -167,7 +167,7 @@ The source of the official extension lives in the main repository under [`browse
 
 ## Forks
 
-- [xjbeta/iina-plus](https://github.com/xjbeta/iina-plus) — IINA fork with extra danmaku support (bilibili etc.). `⭐ 1398 · 🗓 2026-09`
+- [xjbeta/iina-plus](https://github.com/xjbeta/iina-plus) — IINA fork with extra danmaku support (bilibili etc.). `⭐ 1399 · 🗓 2026-09`
 
 ## Plugin Development
 
@@ -182,7 +182,7 @@ The source of the official extension lives in the main repository under [`browse
 
 - [IINA on Wikipedia](https://en.wikipedia.org/wiki/IINA) — Background and history.
 - [mpv manual](https://mpv.io/manual/master/) — IINA exposes most mpv options in its advanced settings; the mpv manual is the reference for them.
-- [yt-dlp](https://github.com/yt-dlp/yt-dlp) — Powers online-media playback in IINA and many plugins. `⭐ 217183 · 🗓 2026-12`
+- [yt-dlp](https://github.com/yt-dlp/yt-dlp) — Powers online-media playback in IINA and many plugins. `⭐ 219021 · 🗓 2026-12`
 
 ## Contribute
 
