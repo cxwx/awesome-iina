@@ -69,6 +69,7 @@ Plugins are written in JavaScript, packaged as `.iinaplgz`, and installed from I
 - [ada-bee/youtube-iina](https://github.com/ada-bee/youtube-iina) — Browse and watch YouTube videos in a sidebar.
 - [Arnav12S/iina-contentplay](https://github.com/Arnav12S/iina-contentplay) — Search movies/series, resolve Real-Debrid streams via Stremio, then play a whole season as a playlist. `⭐ 8 · 🗓 2026-11`
 - [DTTerastar/iina-plugin-channels](https://github.com/DTTerastar/iina-plugin-channels) — IPTV channel browser: M3U playlists with search, groups and an XMLTV now/next guide. `⭐ 8 · 🗓 2026-12`
+- [Fogucoco/iina-stream-chat](https://github.com/Fogucoco/iina-stream-chat) — Live Twitch and Kick chat in the sidebar, with 7TV, BTTV and FFZ emotes.
 - [mhajder/iina-jellyfin](https://github.com/mhajder/iina-jellyfin) — Jellyfin media browser sidebar with automatic subtitle downloading. `⭐ 102 · 🗓 2026-12`
 - [ozykhan/iina-airplay](https://github.com/ozykhan/iina-airplay) — Cast the current file to an Apple TV over AirPlay; IINA stays the remote. `⭐ 51 · 🗓 2026-12`
 - [qydxyx/iina-webdav](https://github.com/qydxyx/iina-webdav) — Connect to a WebDAV server, browse media, and add files or folders to the playlist. `⭐ 1 · 🗓 2026-12`
